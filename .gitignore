@@ -1,0 +1,14 @@
+# секреты и данные — НИКОГДА не коммитить
+keys.env
+phrase.txt
+playerok_token.txt
+*.session
+*.session-journal
+sent.json
+deals.json
+journal.txt
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/

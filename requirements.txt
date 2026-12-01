@@ -1,0 +1,4 @@
+Telethon==1.46.0
+tonutils==2.5.1
+ton-core==0.7.1
+PlayerokAPI==0.2.0

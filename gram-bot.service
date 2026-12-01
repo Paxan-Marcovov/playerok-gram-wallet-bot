@@ -1,0 +1,12 @@
+[Unit]
+Description=Playerok GRAM wallet activation bot
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/gramsend
+ExecStart=/opt/gramsend/venv/bin/python -u gram_bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
